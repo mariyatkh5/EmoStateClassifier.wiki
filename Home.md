@@ -7,7 +7,7 @@ This project focuses on processing Electrodermal Activity (EDA) data, integratin
 
 Make sure you have Python 3.x installed.
 # You can install the required Python packages using pip:
-pip install pandas numpy neurokit2 scipy scikit-learn mlxtend deap openpyxl
+pip install pandas numpy neurokit2 scipy scikit-learn mlxtend deap openpyxl  matplotlib 
 
 
 ## Script Descriptions and sequence
